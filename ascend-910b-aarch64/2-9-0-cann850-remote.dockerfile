@@ -15,7 +15,8 @@ RUN python -m venv /app/.venv && \
     /app/.venv/bin/pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple && \
     /app/.venv/bin/pip install --no-cache-dir torch==2.9.0 torchaudio==2.9.0 torchvision==0.24.0 numpy==1.26.4 && \
     /app/.venv/bin/pip install --no-cache-dir torch-npu==2.9.0 && \
-    /app/.venv/bin/pip install --no-cache-dir setuptools pyyaml
+    /app/.venv/bin/pip install --no-cache-dir setuptools pyyaml && \
+    /app/.venv/bin/pip install --no-cache-dir tqdm decorator scipy attrs psutil
 
 COPY docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 
