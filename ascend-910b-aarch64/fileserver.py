@@ -11,7 +11,8 @@ from typing import Final
 FILES: Final[list[str]] = [
     "Ascend-cann-toolkit_8.5.0_linux-aarch64.run",
     "Ascend-cann-910b-ops_8.5.0_linux-aarch64.run",
-    "Ascend-cann-nnal_8.5.0_linux-aarch64.run"
+    "Ascend-cann-nnal_8.5.0_linux-aarch64.run",
+    "vllm/wheels/xlite-0.1.0-cp310-cp310-linux_aarch64.whl"
 ]
 
 
